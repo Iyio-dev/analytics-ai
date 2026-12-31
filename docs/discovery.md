@@ -27,3 +27,21 @@ Copy the [blank log](../phase0/observations.tsv) into private storage before rec
 Proposed discovery rule: proceed with the first workflow if at least three of five describe the same recent difficulty and two can provide safe examples. Otherwise narrow the segment and repeat. Current evidence is zero interviews. Record the decision, counts, dissenting cases and next experiment.
 
 During beta use comparable tasks and alternate tool order. Time from file selection through verified output. Aim for 15/20 completing unaided, 12/20 exporting, 6/20 returning with another dataset within 30 days and 3/20 actual purchases once payments exist. Record stated interest separately. Calculate median paired time saving as (baseline − tool time) / baseline for positive baselines, disclosing incomplete pairs. Target 50%. Require at least 95% successful supported uploads and 100% agreement on critical benchmark results. Investigate every discrepancy before releasing. Five interviews cannot establish retention or revenue.
+
+## Run the interactive exercise
+
+Download [walkthrough.html](../phase0/walkthrough.html) and open it in a browser. It works offline with the six synthetic records. No real uploads or automated tracking. Start with Reset exercise. Ask the participant to report the recommendation rate after addressing the confirmed repeat. Ask how they treated the blank, why a city might appear more than once and whether they could defend the number in the CSV.
+
+Record whether they can explain both denominators before offering help. Ask them to filter the raw LAGOS category before standardizing. It has no valid answers. Check that they distinguish this from 0%. After standardization the city filter resets. Have them select Ibadan and repeat the calculation, then undo the exclusion. Keep the answer key out of sight.
+
+## Decision record
+
+Current decision is pending interviews. After session five, record only the following aggregate evidence.
+
+| Measure | Result |
+| --- | --- |
+| Completed sessions | 0 of 5 |
+| Most frequent recent difficulty and count | Unobserved |
+| People able to provide permitted samples | Unobserved |
+| Counterexample or reason to keep current tools | Unobserved |
+| Chosen audience and follow-up experiment | Pending |

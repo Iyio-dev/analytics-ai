@@ -2,7 +2,7 @@
 
 ## Phase 0 • In progress
 
-Publish the prepared project to the user-created public Iyio-dev/analytics-ai repository. Prepare the four-file workflow, requirements, screen design, market comparison, cost assumptions, research protocol and benchmarks. Continue Phase 0 with independent recalculation and a participant walkthrough. Pending work includes interviews, independent review and a decision on the first audience.
+Publish the prepared project to the user-created public Iyio-dev/analytics-ai repository. Prepare the four-file workflow, requirements, screen design, market comparison, cost assumptions, research protocol and benchmarks. Continue Phase 0 with independent recalculation and a participant walkthrough. Spreadsheet verification and the sample walkthrough are complete. Pending work includes interviews, human review and a decision on the first audience.
 
 ## Phases 1–7 • Planned
 
