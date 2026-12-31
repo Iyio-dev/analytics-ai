@@ -1,12 +1,25 @@
 # Where we stopped
 
-**31 December 2026 • Phase 0 in progress.** The project discussion is consolidated into the four context files. The repository is documentation-only. No application, deployment, paid service or user research has been completed.
+**31 December 2026 • Planning complete for the proposed sequence. Phase 1 setup is next.** The project discussion is consolidated into the four context files. The repository is documentation-only. No application, deployment, paid service or user research has been completed.
 
 The initial research covered competing tools, costs, architecture and the MVP sequence. Earlier exploratory work included a synthetic walkthrough and reference checks. Those artifacts are in Git history only. Three Python tests and script-level checks passed on the samples. Visual browser testing was not completed. These results establish example answers only.
 
 The next discovery decision is whether questionnaire analysis should be the first workflow. No participants have been interviewed and no outreach has been sent.
 
-## Phase 0 field guide
+## Phase 1 readiness
+
+The [full setup checklist](proposed-features.md#phase-1-setup) separates account access, development tools, settings and deployment. Prior discovery work continues in parallel. It no longer has a separate phase number.
+
+- [x] Existing GitHub repository and four planning files verified.
+- [ ] Confirm Cloudflare Pages and Render access to this repository and check available free capacity.
+- [ ] Confirm the developer workspace, runtimes, branch and independent sample answers.
+- [ ] Create the frontend and backend, ignore private data and verify a local health request.
+- [ ] Deploy the API and website, connect their origins and test both from a fresh browser.
+- [ ] Record the verified URLs, release commit, health result and remaining issues. Leave AI off until Phase 8.
+
+No hosting changes, code scaffold or account configuration were requested in this planning update.
+
+## Discovery field guide
 
 ### First 3–5 days
 

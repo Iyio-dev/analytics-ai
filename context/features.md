@@ -1,8 +1,12 @@
 # Analytics AI • Product overview
 
-**Status** — Phase 0, planning and discovery. No application features have shipped. This file describes the intended experience and the standards for evaluating it.
+**Status** — Planning and discovery. Phase 1 is setup and has not started. No application features have shipped. This file describes the intended experience and the standards for evaluating it.
 
 A user opens a website, selects a messy dataset and receives an analysis without installing software or writing a prompt. They review corrections, check the figures behind a chart and export the result. The core workflow must work even when AI services are unavailable.
+
+## Delivery milestones
+
+The [phase plan](proposed-features.md) covers setup and release checks. Phases 1–2 connect the website and API and isolate temporary sessions. Phases 3–5 import, profile and clean data. Phases 6–7 calculate and visualize verified results. Phases 8–9 add optional AI and reports. Phases 10–11 cover launch and user validation. Saved work and advanced tools remain conditional.
 
 ## Who it should help
 

@@ -29,6 +29,10 @@ Offer useful cleaning and charts free. Compare a ₦1,000 one-off advanced repor
 
 
 
+## Setup timing
+
+Use the [Phase 1 checklist](proposed-features.md#phase-1-setup) for exact configuration and verification. Start with the existing GitHub repository, Cloudflare Pages and one Render service. Keep uploads temporary. Workers AI uses the same Cloudflare account in Phase 8. Saved projects, authentication and object storage wait until Phase 12. Package names below are design options, not services to subscribe to.
+
 ## Online architecture and operating budget
 
 Keep the familiar React client. Choose Python over an all-MERN implementation for direct use of statistical libraries and one API boundary. Node runs frontend tooling. Express would duplicate API responsibilities. PostgreSQL fits linked projects, runs and transformations. Delay persistence until users need it.
